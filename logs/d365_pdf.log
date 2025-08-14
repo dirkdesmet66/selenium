@@ -1,0 +1,100 @@
+13:52:34 | WARNING  | Geen voorkeursprofiel beschikbaar; tijdelijk profiel: C:\Users\desmetd\AppData\Local\Temp\edge_profile_1755172354
+13:52:35 | INFO     | CDP downloads → C:\Users\desmetd\OneDrive - De Watergroep\Documenten\Neptunus\github\selenium\out\L005153_Aquaminerals via Page.setDownloadBehavior
+13:52:35 | INFO     | D365 forceren...
+13:52:48 | INFO     | Filter 'Leveranciersrekening' = L005153
+13:53:26 | WARNING  | Detailcode ≠ gekozen code (VF252585 ≠ 78173391210) – doorgaan met downloaden.
+13:53:26 | INFO     | Factuur geopend: 78173391210
+13:53:26 | INFO     | Display-URL via performance (fast-path).
+13:53:26 | INFO     | JS fetch → 78173391210.pdf (88624 bytes)
+13:53:26 | INFO     | ✅ Download klaar (JS): 78173391210.pdf
+13:54:36 | WARNING  | Terugkeren naar lijst mislukte; TARGET_URL opnieuw laden.
+13:54:40 | INFO     | Filter 'Leveranciersrekening' = L005153
+13:55:17 | WARNING  | Detailcode ≠ gekozen code (VF252585 ≠ 25-H41817) – doorgaan met downloaden.
+13:55:17 | INFO     | Factuur geopend: 25-H41817
+13:55:18 | INFO     | Display-URL via performance (fast-path).
+13:55:18 | INFO     | JS fetch → 25-H41817.pdf (88624 bytes)
+13:55:18 | INFO     | ✅ Download klaar (JS): 25-H41817.pdf
+13:56:28 | WARNING  | Terugkeren naar lijst mislukte; TARGET_URL opnieuw laden.
+13:56:32 | INFO     | Filter 'Leveranciersrekening' = L005153
+13:57:09 | WARNING  | Detailcode ≠ gekozen code (VF252585 ≠ VKR2505653) – doorgaan met downloaden.
+13:57:09 | INFO     | Factuur geopend: VKR2505653
+13:57:10 | INFO     | Display-URL via performance (fast-path).
+13:57:10 | INFO     | JS fetch → VKR2505653.pdf (88624 bytes)
+13:57:10 | INFO     | ✅ Download klaar (JS): VKR2505653.pdf
+13:58:19 | WARNING  | Terugkeren naar lijst mislukte; TARGET_URL opnieuw laden.
+13:58:24 | INFO     | Filter 'Leveranciersrekening' = L005153
+13:59:02 | WARNING  | Detailcode ≠ gekozen code (VF252585 ≠ 5333958) – doorgaan met downloaden.
+13:59:02 | INFO     | Factuur geopend: 5333958
+13:59:02 | INFO     | Display-URL via performance (fast-path).
+13:59:03 | INFO     | JS fetch → 5333958.pdf (88624 bytes)
+13:59:03 | INFO     | ✅ Download klaar (JS): 5333958.pdf
+14:00:12 | WARNING  | Terugkeren naar lijst mislukte; TARGET_URL opnieuw laden.
+14:00:16 | INFO     | Filter 'Leveranciersrekening' = L005153
+14:01:23 | WARNING  | Detailcode ≠ gekozen code (VF252585 ≠ 5333959) – doorgaan met downloaden.
+14:01:23 | INFO     | Factuur geopend: 5333959
+14:02:22 | ERROR    | Kon 'Gescande/Ingescande inkoopfactuur' niet klikken.
+14:02:22 | ERROR    | Geen display-URL voor 5333959; overslaan.
+14:02:32 | INFO     | Factuur geopend: VF252585
+14:02:33 | INFO     | Display-URL via performance (fast-path).
+14:02:33 | INFO     | JS fetch → VF252585.pdf (88624 bytes)
+14:02:33 | INFO     | ✅ Download klaar (JS): VF252585.pdf
+14:11:25 | WARNING  | Geen voorkeursprofiel beschikbaar; tijdelijk profiel: C:\Users\desmetd\AppData\Local\Temp\edge_profile_1755173485
+14:11:29 | INFO     | CDP downloads → C:\Users\desmetd\OneDrive - De Watergroep\Documenten\Neptunus\github\selenium\out\L005153_Aquaminerals via Browser.setDownloadBehavior
+14:11:29 | INFO     | D365 forceren...
+14:11:50 | INFO     | Filter 'Leveranciersrekening' = L005153
+14:12:58 | WARNING  | Detailcode ≠ gekozen code (VF252585 ≠ 5333960) – doorgaan met downloaden.
+14:12:58 | INFO     | Factuur geopend: 5333960
+14:13:57 | ERROR    | Kon 'Gescande/Ingescande inkoopfactuur' niet klikken.
+14:13:57 | ERROR    | Geen display-URL voor 5333960; overslaan.
+15:05:05 | WARNING  | Geen voorkeursprofiel beschikbaar; tijdelijk profiel: C:\Users\desmetd\AppData\Local\Temp\edge_profile_1755176705
+15:05:06 | INFO     | CDP downloads → C:\Users\desmetd\OneDrive - De Watergroep\Documenten\Neptunus\github\selenium\out\L005153_Aquaminerals via Page.setDownloadBehavior
+15:05:06 | INFO     | D365 forceren...
+15:05:20 | INFO     | Filter 'Leveranciersrekening' = L005153
+15:06:27 | WARNING  | Detailcode ≠ gekozen code (VF252585 ≠ 5333961) – doorgaan met downloaden.
+15:06:27 | INFO     | Factuur geopend: 5333961
+15:07:25 | ERROR    | Kon 'Gescande/Ingescande inkoopfactuur' niet klikken.
+15:07:25 | ERROR    | Geen display-URL voor 5333961; overslaan.
+15:08:35 | WARNING  | Terugkeren naar lijst mislukte; TARGET_URL opnieuw laden.
+15:08:40 | INFO     | Filter 'Leveranciersrekening' = L005153
+15:09:19 | WARNING  | Detailcode ≠ gekozen code (VF252585 ≠ 5333962) – doorgaan met downloaden.
+15:09:19 | INFO     | Factuur geopend: 5333962
+15:09:20 | INFO     | Display-URL via performance (fast-path).
+15:09:20 | INFO     | JS fetch → 5333962.pdf (87153 bytes)
+15:09:20 | INFO     | ✅ Download klaar (JS): 5333962.pdf
+15:09:29 | WARNING  | Detailcode ≠ gekozen code (VF252585 ≠ Afvalophaling en recyclage (OH diensten andere)) – doorgaan met downloaden.
+15:09:29 | INFO     | Factuur geopend: Afvalophaling en recyclage (OH diensten andere)
+15:09:35 | INFO     | Display-URL via performance (fast-path).
+15:09:35 | INFO     | JS fetch → Afvalophaling en recyclage (OH diensten andere).pdf (87153 bytes)
+15:09:35 | INFO     | ✅ Download klaar (JS): Afvalophaling en recyclage (OH diensten andere).pdf
+15:09:47 | INFO     | Alle facturen verwerkt / einde grid. Klaar.
+15:09:47 | INFO     | Klaar met bulk. Totaal gedownload: 2
+15:09:47 | INFO     | Browser blijft open (debug).
+15:18:30 | WARNING  | Geen voorkeursprofiel beschikbaar; tijdelijk profiel: C:\Users\desmetd\AppData\Local\Temp\edge_profile_1755177510
+15:19:19 | WARNING  | State bewaren faalde: [Errno 28] No space left on device
+15:23:42 | WARNING  | Geen voorkeursprofiel beschikbaar; tijdelijk profiel: C:\Users\desmetd\AppData\Local\Temp\edge_profile_1755177822
+15:23:45 | INFO     | CDP downloads → C:\Users\desmetd\OneDrive - De Watergroep\Documenten\Neptunus\github\selenium\out\L005153_Aquaminerals via Page.setDownloadBehavior
+15:23:45 | INFO     | D365 forceren...
+15:23:45 | INFO     | Browser blijft open (debug).
+15:39:26 | WARNING  | Geen voorkeursprofiel beschikbaar; tijdelijk profiel: C:\Users\desmetd\AppData\Local\Temp\edge_profile_1755178766
+15:39:28 | INFO     | Edge version: 139.0.3405.86 | Driver: {'msedgedriverVersion': '139.0.3405.86 (057d25f32fabb780156de2f3c94b32afaefae1c5)', 'userDataDir': 'C:\\Users\\desmetd\\AppData\\Local\\Temp\\edge_profile_1755178766'} | W3C: True
+15:39:29 | INFO     | CDP downloads → C:\Users\desmetd\OneDrive - De Watergroep\Documenten\Neptunus\github\selenium\out\L005153_Aquaminerals via Browser.setDownloadBehavior
+15:39:29 | INFO     | D365 forceren...
+15:39:36 | INFO     | Filter 'Leveranciersrekening' = L005153
+15:40:16 | INFO     | Factuur geopend (OK): 78173391210
+15:41:03 | INFO     | Browser blijft open (debug).
+15:42:07 | WARNING  | Geen voorkeursprofiel beschikbaar; tijdelijk profiel: C:\Users\desmetd\AppData\Local\Temp\edge_profile_1755178927
+15:42:47 | WARNING  | Geen voorkeursprofiel beschikbaar; tijdelijk profiel: C:\Users\desmetd\AppData\Local\Temp\edge_profile_1755178967
+15:42:48 | INFO     | Edge version: 139.0.3405.86 | Driver: {'msedgedriverVersion': '139.0.3405.86 (057d25f32fabb780156de2f3c94b32afaefae1c5)', 'userDataDir': 'C:\\Users\\desmetd\\AppData\\Local\\Temp\\edge_profile_1755178967'} | W3C: True
+15:42:49 | INFO     | CDP downloads → C:\Users\desmetd\OneDrive - De Watergroep\Documenten\Neptunus\github\selenium\out\L005153_Aquaminerals via Browser.setDownloadBehavior
+15:42:49 | INFO     | D365 forceren...
+15:42:57 | INFO     | Filter 'Leveranciersrekening' = L005153
+15:43:37 | INFO     | Factuur geopend (OK): 78173391210
+15:44:34 | ERROR    | Kon 'Gescande/Ingescande inkoopfactuur' niet klikken.
+15:44:34 | ERROR    | Geen display-URL voor 78173391210; overslaan.
+15:45:44 | WARNING  | Terugkeren naar lijst mislukte; TARGET_URL opnieuw laden.
+15:45:50 | INFO     | Filter 'Leveranciersrekening' = L005153
+15:46:30 | WARNING  | Detailcode ≠ gekozen code (78173391210 ≠ 25-H41817) – nieuwe poging.
+15:48:25 | WARNING  | Kon JUISTE detail niet openen: 25-H41817 (skip)
+15:49:26 | WARNING  | Retries opgebruikt voor grid_ready_loop: Message: 
+
+15:49:26 | INFO     | Browser blijft open (debug).
